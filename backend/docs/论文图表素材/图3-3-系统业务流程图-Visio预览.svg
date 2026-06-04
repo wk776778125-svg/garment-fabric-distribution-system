@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1075" height="739" viewBox="0 0 1075.1999999999998 739.2">
+  <style>.shape{fill:#fff;stroke:#000;stroke-width:1.4;}.line{fill:none;stroke:#000;stroke-width:1.2;}.txt{font-family:&quot;Times New Roman&quot;,&quot;SimSun&quot;,&quot;Songti SC&quot;,serif;font-size:10.5pt;fill:#000;text-anchor:middle;dominant-baseline:middle;}.bold{font-weight:bold;}</style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect class="shape" x="46.08" y="61.44" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="129.6" y="91.2">1. 用户登录</text>
+  <rect class="shape" x="247.68" y="61.44" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="331.2" y="82.2">2. 后端校验</text>
+  <text class="txt" x="331.2" y="100.2">账号与角色</text>
+  <rect class="shape" x="454.08" y="61.44" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="537.6" y="82.2">3. 进入对应</text>
+  <text class="txt" x="537.6" y="100.2">角色首页</text>
+  <rect class="shape" x="660.48" y="61.44" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="744.0" y="82.2">4. 裁货员工</text>
+  <text class="txt" x="744.0" y="100.2">录入裁单</text>
+  <rect class="shape" x="862.08" y="61.44" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="945.6" y="82.2">5. 创建裁单</text>
+  <text class="txt" x="945.6" y="100.2">并生成扎货</text>
+  <rect class="shape" x="862.08" y="239.04" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="945.6" y="259.8">6. 裁单状态：</text>
+  <text class="txt" x="945.6" y="277.8">未分配</text>
+  <rect class="shape" x="660.48" y="239.04" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="744.0" y="259.8">7. 选择待分配</text>
+  <text class="txt" x="744.0" y="277.8">裁单</text>
+  <rect class="shape" x="454.08" y="239.04" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="537.6" y="259.8">8. 选择员工与</text>
+  <text class="txt" x="537.6" y="277.8">分配方式</text>
+  <rect class="shape" x="247.68" y="239.04" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="331.2" y="259.8">9. 生成</text>
+  <text class="txt" x="331.2" y="277.8">预分配结果</text>
+  <rect class="shape" x="46.08" y="239.04" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="129.6" y="259.8">10. 确认并</text>
+  <text class="txt" x="129.6" y="277.8">提交分配</text>
+  <rect class="shape" x="46.08" y="416.64" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="129.6" y="437.4">11. 裁单状态：</text>
+  <text class="txt" x="129.6" y="455.4">已分配完</text>
+  <rect class="shape" x="247.68" y="416.64" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="331.2" y="437.4">12. 员工查看</text>
+  <text class="txt" x="331.2" y="455.4">我的任务</text>
+  <rect class="shape" x="454.08" y="416.64" width="167.04" height="59.52" rx="6"/>
+  <text class="txt" x="537.6" y="437.4">13. 修改</text>
+  <text class="txt" x="537.6" y="455.4">任务状态</text>
+  <line class="line" x1="213.12" y1="91.2" x2="247.68" y2="91.2" marker-end="url(#arrow)"/>
+  <line class="line" x1="414.72" y1="91.2" x2="454.08" y2="91.2" marker-end="url(#arrow)"/>
+  <line class="line" x1="621.12" y1="91.2" x2="660.48" y2="91.2" marker-end="url(#arrow)"/>
+  <line class="line" x1="827.52" y1="91.2" x2="862.08" y2="91.2" marker-end="url(#arrow)"/>
+  <line class="line" x1="945.6" y1="120.96" x2="945.6" y2="239.04" marker-end="url(#arrow)"/>
+  <line class="line" x1="862.08" y1="268.8" x2="827.52" y2="268.8" marker-end="url(#arrow)"/>
+  <line class="line" x1="660.48" y1="268.8" x2="621.12" y2="268.8" marker-end="url(#arrow)"/>
+  <line class="line" x1="454.08" y1="268.8" x2="414.72" y2="268.8" marker-end="url(#arrow)"/>
+  <line class="line" x1="247.68" y1="268.8" x2="213.12" y2="268.8" marker-end="url(#arrow)"/>
+  <line class="line" x1="129.6" y1="298.56" x2="129.6" y2="416.64" marker-end="url(#arrow)"/>
+  <line class="line" x1="213.12" y1="446.4" x2="247.68" y2="446.4" marker-end="url(#arrow)"/>
+  <line class="line" x1="414.72" y1="446.4" x2="454.08" y2="446.4" marker-end="url(#arrow)"/>
+  <polygon class="shape" points="744.0,400.8 837.6,446.4 744.0,492.0 650.4,446.4"/>
+  <text class="txt" x="744.0" y="437.4">14. 是否全部</text>
+  <text class="txt" x="744.0" y="455.4">员工任务完成？</text>
+  <line class="line" x1="621.12" y1="446.4" x2="650.4" y2="446.4" marker-end="url(#arrow)"/>
+  <rect class="shape" x="496.8" y="546.24" width="235.2" height="69.12" rx="6"/>
+  <text class="txt" x="614.4" y="571.8">否：保持已分配完</text>
+  <text class="txt" x="614.4" y="589.8">仍有员工任务未完成</text>
+  <rect class="shape" x="765.6" y="546.24" width="235.2" height="69.12" rx="6"/>
+  <text class="txt" x="883.2" y="571.8">是：裁单状态更新为已完成</text>
+  <text class="txt" x="883.2" y="589.8">全部员工任务已完成</text>
+  <line class="line" x1="705.6" y1="492.48" x2="614.4" y2="546.24" marker-end="url(#arrow)"/>
+  <line class="line" x1="782.4" y1="492.48" x2="883.2" y2="546.24" marker-end="url(#arrow)"/>
+  <rect class="shape" x="614.4" y="656.64" width="268.8" height="59.52" rx="6"/>
+  <text class="txt" x="748.8" y="677.4">15. 统计模块汇总</text>
+  <text class="txt" x="748.8" y="695.4">完成情况</text>
+  <line class="line" x1="614.4" y1="615.36" x2="715.2" y2="656.64" marker-end="url(#arrow)"/>
+  <line class="line" x1="883.2" y1="615.36" x2="782.4" y2="656.64" marker-end="url(#arrow)"/>
+</svg>

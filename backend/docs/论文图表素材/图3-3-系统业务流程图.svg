@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1440" viewBox="0 0 1300 1440">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#333" /></marker>
+  <style>
+    .title { font: 700 28px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxTitle { font: 700 18px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxText { font: 15px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .small { font: 14px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .arrow { stroke:#333; stroke-width:2; fill:none; marker-end:url(#arrow); }
+    .line { stroke:#555; stroke-width:1.8; fill:none; }
+  </style>
+</defs><rect x="0" y="0" width="1300" height="1440" fill="white"/>
+<text x="650.0" y="48" text-anchor="middle" class="title">图3-3 系统业务流程图</text>
+<rect x="420" y="85" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="115" text-anchor="middle" class="boxTitle">用户登录</text>
+<path d="M650.0,143 L650.0,155" class="arrow"/>
+<rect x="420" y="155" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="185" text-anchor="middle" class="boxTitle">后端校验账号与角色</text>
+<path d="M650.0,213 L650.0,225" class="arrow"/>
+<rect x="420" y="225" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="255" text-anchor="middle" class="boxTitle">进入对应角色首页</text>
+<path d="M650.0,283 L650.0,295" class="arrow"/>
+<rect x="420" y="295" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="325" text-anchor="middle" class="boxTitle">裁货员工录入裁单</text>
+<path d="M650.0,353 L650.0,365" class="arrow"/>
+<rect x="420" y="365" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="395" text-anchor="middle" class="boxTitle">后端事务创建裁单并生成扎货</text>
+<path d="M650.0,423 L650.0,435" class="arrow"/>
+<rect x="420" y="435" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="465" text-anchor="middle" class="boxTitle">裁单状态：未分配</text>
+<path d="M650.0,493 L650.0,505" class="arrow"/>
+<rect x="420" y="505" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="535" text-anchor="middle" class="boxTitle">员工管理员或管理员选择裁单</text>
+<path d="M650.0,563 L650.0,575" class="arrow"/>
+<rect x="420" y="575" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="605" text-anchor="middle" class="boxTitle">选择员工与分配方式</text>
+<path d="M650.0,633 L650.0,645" class="arrow"/>
+<rect x="420" y="645" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="675" text-anchor="middle" class="boxTitle">生成预分配结果</text>
+<path d="M650.0,703 L650.0,715" class="arrow"/>
+<rect x="420" y="715" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="745" text-anchor="middle" class="boxTitle">确认并提交分配</text>
+<path d="M650.0,773 L650.0,785" class="arrow"/>
+<rect x="420" y="785" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="815" text-anchor="middle" class="boxTitle">裁单状态：已分配完</text>
+<path d="M650.0,843 L650.0,855" class="arrow"/>
+<rect x="420" y="855" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="885" text-anchor="middle" class="boxTitle">普通员工查看我的任务</text>
+<path d="M650.0,913 L650.0,925" class="arrow"/>
+<rect x="420" y="925" width="460" height="58" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="955" text-anchor="middle" class="boxTitle">员工修改任务状态</text>
+<path d="M650.0,983 L650.0,1038" class="arrow"/>
+<polygon points="650.0,1038 860.0,1104 650.0,1170 440.0,1104" fill="#FFF9EA" stroke="#B8860B" stroke-width="1.5"/>
+<text x="650.0" y="1110" text-anchor="middle" class="boxTitle">是否所有员工任务完成？</text>
+<text x="405.0" y="1100" class="small">否</text>
+<text x="880.0" y="1100" class="small">是</text>
+<path d="M440.0,1104 L360,1104" class="line"/>
+<path d="M360,1104 L360,1228" class="arrow"/>
+<path d="M860.0,1104 L1100,1104" class="line"/>
+<path d="M1100,1104 L1100,1228" class="arrow"/>
+<rect x="80" y="1228" width="360" height="82" rx="8" fill="#FFFDF7" stroke="#B8860B" stroke-width="1.5"/>
+<text x="260.0" y="1258" text-anchor="middle" class="boxTitle">保持已分配完</text>
+<text x="260.0" y="1286" text-anchor="middle" class="boxText">仍有员工任务未完成</text>
+<rect x="970" y="1228" width="300" height="82" rx="8" fill="#F2FFF5" stroke="#3D8B4E" stroke-width="1.5"/>
+<text x="1120.0" y="1258" text-anchor="middle" class="boxTitle">裁单状态：已完成</text>
+<text x="1120.0" y="1286" text-anchor="middle" class="boxText">全部员工任务已完成</text>
+<path d="M260,1310 L520,1378" class="arrow"/>
+<path d="M1120,1310 L780,1378" class="arrow"/>
+<rect x="420" y="1378" width="460" height="82" rx="8" fill="#F4F7FB" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="650.0" y="1408" text-anchor="middle" class="boxTitle">统计模块</text>
+<text x="650.0" y="1436" text-anchor="middle" class="boxText">汇总裁单状态和员工完成情况</text>
+</svg>

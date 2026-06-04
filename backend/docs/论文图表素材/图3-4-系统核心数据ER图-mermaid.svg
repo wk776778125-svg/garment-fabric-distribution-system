@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1800" viewBox="0 0 3000 1800">
+<defs><style>
+.line{fill:none;stroke:#111;stroke-width:2.1}
+.entity{fill:#fff;stroke:#111;stroke-width:2.8}
+.relationship{fill:#fff;stroke:#111;stroke-width:2.5}
+.attr{fill:#fff;stroke:#111;stroke-width:2.1}
+.entityText{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:33px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}
+.relText{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:28px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}
+.attrText{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:25px;font-weight:600;fill:#111;text-anchor:middle;dominant-baseline:middle}
+.card{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:25px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}
+</style></defs><rect width="100%" height="100%" fill="#fff"/>
+  <path class="line" d="M 285 246 L 285 331"/>
+  <path class="line" d="M 285 409 L 285 530"/>
+  <path class="line" d="M 285 616 L 285 1125 L 488 1125"/>
+  <path class="line" d="M 642 1125 L 740 1125"/>
+  <path class="line" d="M 1260 560 L 1260 350 L 962 350"/>
+  <path class="line" d="M 885 311 L 885 216"/>
+  <path class="line" d="M 1260 560 L 1260 350 L 1308 350"/>
+  <path class="line" d="M 1385 311 L 1385 216"/>
+  <path class="line" d="M 1400 605 L 1542 605"/>
+  <path class="line" d="M 1698 605 L 1820 605"/>
+  <path class="line" d="M 2100 605 L 2132 605"/>
+  <path class="line" d="M 2288 605 L 2380 603"/>
+  <path class="line" d="M 1260 650 L 1260 845 L 1402 845"/>
+  <path class="line" d="M 1558 845 L 1840 1075"/>
+  <path class="line" d="M 1960 650 L 1960 760 L 1975 801"/>
+  <path class="line" d="M 1975 879 L 1975 1030"/>
+  <path class="line" d="M 1120 605 L 880 605 L 880 771"/>
+  <path class="line" d="M 880 849 L 880 1080"/>
+  <path class="line" d="M 1020 1125 L 1002 1285"/>
+  <path class="line" d="M 1080 1324 L 1260 1465"/>
+  <path class="line" d="M 1975 1120 L 1975 1285 L 1658 1285"/>
+  <path class="line" d="M 1580 1324 L 1540 1465"/>
+  <path class="line" d="M 285 160 L 110 100"/>
+  <path class="line" d="M 285 160 L 430 100"/>
+  <path class="line" d="M 285 530 L 80 550"/>
+  <path class="line" d="M 285 616 L 105 635"/>
+  <path class="line" d="M 285 616 L 430 635"/>
+  <path class="line" d="M 885 130 L 700 75"/>
+  <path class="line" d="M 885 130 L 1030 75"/>
+  <path class="line" d="M 1385 130 L 1210 75"/>
+  <path class="line" d="M 1385 130 L 1540 75"/>
+  <path class="line" d="M 1260 560 L 980 485"/>
+  <path class="line" d="M 1260 560 L 1260 485"/>
+  <path class="line" d="M 1260 560 L 1450 485"/>
+  <path class="line" d="M 1260 650 L 1020 690"/>
+  <path class="line" d="M 1960 560 L 1760 485"/>
+  <path class="line" d="M 1960 560 L 2050 485"/>
+  <path class="line" d="M 2515 560 L 2340 485"/>
+  <path class="line" d="M 2515 560 L 2660 485"/>
+  <path class="line" d="M 1975 1030 L 1740 960"/>
+  <path class="line" d="M 1975 1030 L 1940 960"/>
+  <path class="line" d="M 2110 1075 L 2190 1045"/>
+  <path class="line" d="M 1975 1120 L 1950 1165"/>
+  <path class="line" d="M 880 1080 L 650 1000"/>
+  <path class="line" d="M 880 1080 L 1010 1000"/>
+  <path class="line" d="M 1400 1510 L 1130 1590"/>
+  <path class="line" d="M 1400 1510 L 1400 1640"/>
+  <path class="line" d="M 1400 1510 L 1655 1590"/>
+<polygon class="relationship" points="285,331.0 362.5,370 285,409.0 207.5,370"/>
+<text class="relText" x="285" y="370">关联</text>
+<polygon class="relationship" points="565,1086.0 642.5,1125 565,1164.0 487.5,1125"/>
+<text class="relText" x="565" y="1125">接收</text>
+<polygon class="relationship" points="885,311.0 962.5,350 885,389.0 807.5,350"/>
+<text class="relText" x="885" y="350">包含</text>
+<polygon class="relationship" points="1385,311.0 1462.5,350 1385,389.0 1307.5,350"/>
+<text class="relText" x="1385" y="350">包含</text>
+<polygon class="relationship" points="1620,566.0 1697.5,605 1620,644.0 1542.5,605"/>
+<text class="relText" x="1620" y="605">划分</text>
+<polygon class="relationship" points="2210,566.0 2287.5,605 2210,644.0 2132.5,605"/>
+<text class="relText" x="2210" y="605">拥有</text>
+<polygon class="relationship" points="1480,806.0 1557.5,845 1480,884.0 1402.5,845"/>
+<text class="relText" x="1480" y="845">生成</text>
+<polygon class="relationship" points="1975,801.0 2052.5,840 1975,879.0 1897.5,840"/>
+<text class="relText" x="1975" y="840">归属</text>
+<polygon class="relationship" points="880,771.0 957.5,810 880,849.0 802.5,810"/>
+<text class="relText" x="880" y="810">分配</text>
+<polygon class="relationship" points="1080,1246.0 1157.5,1285 1080,1324.0 1002.5,1285"/>
+<text class="relText" x="1080" y="1285">包含</text>
+<polygon class="relationship" points="1580,1246.0 1657.5,1285 1580,1324.0 1502.5,1285"/>
+<text class="relText" x="1580" y="1285">对应</text>
+<rect class="entity" x="160" y="160" width="250" height="86"/>
+<text class="entityText" x="285.0" y="203.0">用户账号</text>
+<rect class="entity" x="160" y="530" width="250" height="86"/>
+<text class="entityText" x="285.0" y="573.0">员工</text>
+<rect class="entity" x="760" y="130" width="250" height="86"/>
+<text class="entityText" x="885.0" y="173.0">尺码需求</text>
+<rect class="entity" x="1260" y="130" width="250" height="86"/>
+<text class="entityText" x="1385.0" y="173.0">布序数据</text>
+<rect class="entity" x="1120" y="560" width="280" height="90"/>
+<text class="entityText" x="1260.0" y="605.0">裁单</text>
+<rect class="entity" x="1820" y="560" width="280" height="90"/>
+<text class="entityText" x="1960.0" y="605.0">客户裁单</text>
+<rect class="entity" x="2380" y="560" width="270" height="86"/>
+<text class="entityText" x="2515.0" y="603.0">客户需求</text>
+<rect class="entity" x="1840" y="1030" width="270" height="90"/>
+<text class="entityText" x="1975.0" y="1075.0">扎货</text>
+<rect class="entity" x="740" y="1080" width="280" height="90"/>
+<text class="entityText" x="880.0" y="1125.0">员工任务</text>
+<rect class="entity" x="1260" y="1420" width="280" height="90"/>
+<text class="entityText" x="1400.0" y="1465.0">任务明细</text>
+<ellipse class="attr" cx="110" cy="70" rx="76" ry="30"/>
+<text class="attrText" x="110" y="70">用户名</text>
+<ellipse class="attr" cx="430" cy="70" rx="62" ry="30"/>
+<text class="attrText" x="430" y="70">角色</text>
+<ellipse class="attr" cx="80" cy="520" rx="62" ry="30"/>
+<text class="attrText" x="80" y="520">工号</text>
+<ellipse class="attr" cx="105" cy="665" rx="62" ry="30"/>
+<text class="attrText" x="105" y="665">分组</text>
+<ellipse class="attr" cx="430" cy="665" rx="93" ry="30"/>
+<text class="attrText" x="430" y="665">能力系数</text>
+<ellipse class="attr" cx="700" cy="45" rx="62" ry="30"/>
+<text class="attrText" x="700" y="45">尺码</text>
+<ellipse class="attr" cx="1030" cy="45" rx="110" ry="30"/>
+<text class="attrText" x="1030" y="45">件数/比例</text>
+<ellipse class="attr" cx="1210" cy="45" rx="62" ry="30"/>
+<text class="attrText" x="1210" y="45">布序</text>
+<ellipse class="attr" cx="1540" cy="45" rx="93" ry="30"/>
+<text class="attrText" x="1540" y="45">计划件数</text>
+<ellipse class="attr" cx="980" cy="455" rx="62" ry="30"/>
+<text class="attrText" x="980" y="455">款号</text>
+<ellipse class="attr" cx="1260" cy="455" rx="62" ry="30"/>
+<text class="attrText" x="1260" y="455">床号</text>
+<ellipse class="attr" cx="1450" cy="455" rx="62" ry="30"/>
+<text class="attrText" x="1450" y="455">布号</text>
+<ellipse class="attr" cx="1020" cy="720" rx="62" ry="30"/>
+<text class="attrText" x="1020" y="720">状态</text>
+<ellipse class="attr" cx="1760" cy="455" rx="76" ry="30"/>
+<text class="attrText" x="1760" y="455">客户名</text>
+<ellipse class="attr" cx="2050" cy="455" rx="93" ry="30"/>
+<text class="attrText" x="2050" y="455">独立床号</text>
+<ellipse class="attr" cx="2340" cy="455" rx="62" ry="30"/>
+<text class="attrText" x="2340" y="455">尺码</text>
+<ellipse class="attr" cx="2660" cy="455" rx="93" ry="30"/>
+<text class="attrText" x="2660" y="455">需求件数</text>
+<ellipse class="attr" cx="1740" cy="930" rx="62" ry="30"/>
+<text class="attrText" x="1740" y="930">扎号</text>
+<ellipse class="attr" cx="1940" cy="930" rx="62" ry="30"/>
+<text class="attrText" x="1940" y="930">尺码</text>
+<ellipse class="attr" cx="2190" cy="1045" rx="62" ry="30"/>
+<text class="attrText" x="2190" y="1045">件数</text>
+<ellipse class="attr" cx="1950" cy="1195" rx="62" ry="30"/>
+<text class="attrText" x="1950" y="1195">布序</text>
+<ellipse class="attr" cx="650" cy="970" rx="93" ry="30"/>
+<text class="attrText" x="650" y="970">分配件数</text>
+<ellipse class="attr" cx="1010" cy="970" rx="93" ry="30"/>
+<text class="attrText" x="1010" y="970">完成状态</text>
+<ellipse class="attr" cx="1130" cy="1620" rx="62" ry="30"/>
+<text class="attrText" x="1130" y="1620">扎号</text>
+<ellipse class="attr" cx="1400" cy="1670" rx="62" ry="30"/>
+<text class="attrText" x="1400" y="1670">尺码</text>
+<ellipse class="attr" cx="1655" cy="1620" rx="62" ry="30"/>
+<text class="attrText" x="1655" y="1620">件数</text>
+  <text class="card" x="245" y="300">1</text>
+  <text class="card" x="330" y="465">0..1</text>
+  <text class="card" x="330" y="760">1</text>
+  <text class="card" x="670" y="1105">N</text>
+  <text class="card" x="1210" y="480">1</text>
+  <text class="card" x="900" y="260">N</text>
+  <text class="card" x="1340" y="480">1</text>
+  <text class="card" x="1400" y="260">N</text>
+  <text class="card" x="1460" y="585">1</text>
+  <text class="card" x="1730" y="585">N</text>
+  <text class="card" x="2110" y="585">1</text>
+  <text class="card" x="2310" y="585">N</text>
+  <text class="card" x="1305" y="735">1</text>
+  <text class="card" x="1660" y="825">N</text>
+  <text class="card" x="2005" y="715">1</text>
+  <text class="card" x="2010" y="955">N</text>
+  <text class="card" x="1000" y="585">1</text>
+  <text class="card" x="895" y="990">N</text>
+  <text class="card" x="1040" y="1105">1</text>
+  <text class="card" x="1110" y="1380">N</text>
+  <text class="card" x="2020" y="1220">1</text>
+  <text class="card" x="1630" y="1380">N</text>
+</svg>

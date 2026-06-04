@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="860" viewBox="0 0 1300 860">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#333" /></marker>
+  <style>
+    .title { font: 700 28px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxTitle { font: 700 18px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxText { font: 15px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .small { font: 14px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .arrow { stroke:#333; stroke-width:2; fill:none; marker-end:url(#arrow); }
+    .line { stroke:#555; stroke-width:1.8; fill:none; }
+  </style>
+</defs><rect x="0" y="0" width="1300" height="860" fill="white"/>
+<text x="650.0" y="48" text-anchor="middle" class="title">图3-2 系统功能模块图</text>
+<rect x="430" y="85" width="440" height="82" rx="8" fill="#EAF2FF" stroke="#3867B7" stroke-width="1.5"/>
+<text x="650.0" y="115" text-anchor="middle" class="boxTitle">服装裁床分配管理系统</text>
+<path d="M650,167 L650,205" class="line"/>
+<path d="M340,205 L960,205" class="line"/>
+<rect x="90" y="230" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="340.0" y="260" text-anchor="middle" class="boxTitle">登录与权限模块</text>
+<text x="340.0" y="288" text-anchor="middle" class="boxText">账号登录 / token校验</text>
+<text x="340.0" y="311" text-anchor="middle" class="boxText">角色权限控制</text>
+<path d="M340.0,205 L340.0,230" class="line"/>
+<path d="M335.0,222 L345.0,222 L340.0,230 z" fill="#333"/>
+<rect x="710" y="230" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="960.0" y="260" text-anchor="middle" class="boxTitle">账号管理模块</text>
+<text x="960.0" y="288" text-anchor="middle" class="boxText">创建员工管理员账号</text>
+<text x="960.0" y="311" text-anchor="middle" class="boxText">创建裁货员工账号 / 修改账号</text>
+<path d="M960.0,205 L960.0,230" class="line"/>
+<path d="M955.0,222 L965.0,222 L960.0,230 z" fill="#333"/>
+<rect x="90" y="375" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="340.0" y="405" text-anchor="middle" class="boxTitle">裁单管理模块</text>
+<text x="340.0" y="433" text-anchor="middle" class="boxText">录入裁单 / 裁单列表</text>
+<text x="340.0" y="456" text-anchor="middle" class="boxText">裁单详情 / 修改裁单 / 删除裁单</text>
+<path d="M340.0,205 L340.0,375" class="line"/>
+<path d="M335.0,367 L345.0,367 L340.0,375 z" fill="#333"/>
+<rect x="710" y="375" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="960.0" y="405" text-anchor="middle" class="boxTitle">扎货生成模块</text>
+<text x="960.0" y="433" text-anchor="middle" class="boxText">尺码实际件数 / 改码计算</text>
+<text x="960.0" y="456" text-anchor="middle" class="boxText">多客户归属 / 合并小扎 / 连续扎</text>
+<text x="960.0" y="479" text-anchor="middle" class="boxText">号</text>
+<path d="M960.0,205 L960.0,375" class="line"/>
+<path d="M955.0,367 L965.0,367 L960.0,375 z" fill="#333"/>
+<rect x="90" y="520" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="340.0" y="550" text-anchor="middle" class="boxTitle">员工管理模块</text>
+<text x="340.0" y="578" text-anchor="middle" class="boxText">新增员工 / 修改员工 / 删除员工</text>
+<text x="340.0" y="601" text-anchor="middle" class="boxText">按组查看 / 按工号搜索</text>
+<path d="M340.0,205 L340.0,520" class="line"/>
+<path d="M335.0,512 L345.0,512 L340.0,520 z" fill="#333"/>
+<rect x="710" y="520" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="960.0" y="550" text-anchor="middle" class="boxTitle">任务分配模块</text>
+<text x="960.0" y="578" text-anchor="middle" class="boxText">平均分配 / 按能力分配</text>
+<text x="960.0" y="601" text-anchor="middle" class="boxText">手动目标 / 预分配调整 / 提交分</text>
+<text x="960.0" y="624" text-anchor="middle" class="boxText">配</text>
+<path d="M960.0,205 L960.0,520" class="line"/>
+<path d="M955.0,512 L965.0,512 L960.0,520 z" fill="#333"/>
+<rect x="90" y="665" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="340.0" y="695" text-anchor="middle" class="boxTitle">员工任务模块</text>
+<text x="340.0" y="723" text-anchor="middle" class="boxText">查看我的任务</text>
+<text x="340.0" y="746" text-anchor="middle" class="boxText">按日月状态筛选 / 修改任务状态</text>
+<path d="M340.0,205 L340.0,665" class="line"/>
+<path d="M335.0,657 L345.0,657 L340.0,665 z" fill="#333"/>
+<rect x="710" y="665" width="500" height="100" rx="8" fill="#FAFCFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="960.0" y="695" text-anchor="middle" class="boxTitle">数据统计模块</text>
+<text x="960.0" y="723" text-anchor="middle" class="boxText">裁单统计 / 员工完成情况</text>
+<text x="960.0" y="746" text-anchor="middle" class="boxText">个人完成统计</text>
+<path d="M960.0,205 L960.0,665" class="line"/>
+<path d="M955.0,657 L965.0,657 L960.0,665 z" fill="#333"/>
+</svg>

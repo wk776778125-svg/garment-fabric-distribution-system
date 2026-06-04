@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker>
+<style>.rel{fill:none;stroke:#111;stroke-width:2.4;marker-end:url(#arrow)}.entity,.head{fill:#fff;stroke:#111;stroke-width:2.6}.title{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:30px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}.table{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:25px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}.field{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:24px;font-weight:500;fill:#111;text-anchor:middle;dominant-baseline:middle}.relLabel{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:24px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}</style></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+  <path class="rel" d="M 270 300 L 270 420"/>
+  <path class="rel" d="M 1165 430 L 1165 350 L 900 350 L 900 300"/>
+  <path class="rel" d="M 1165 430 L 1165 350 L 1370 350 L 1370 300"/>
+  <path class="rel" d="M 1400 545 L 1500 545 L 1500 350 L 1850 350 L 1850 300"/>
+  <path class="rel" d="M 1400 545 L 1700 535"/>
+  <path class="rel" d="M 1895 640 L 1895 720 L 1960 875"/>
+  <path class="rel" d="M 1895 640 L 1895 750 L 1800 955 L 1800 955"/>
+  <path class="rel" d="M 1165 660 L 1165 770 L 1330 955"/>
+  <path class="rel" d="M 270 620 L 270 1090 L 600 1090"/>
+  <path class="rel" d="M 930 545 L 760 545 L 760 980 L 815 980"/>
+  <path class="rel" d="M 1030 1090 L 1095 1090 L 1095 1380 L 1160 1380"/>
+  <path class="rel" d="M 1565 1070 L 1375 1280"/>
+<rect class="entity" x="90" y="120" width="360" height="180"/>
+<rect class="head" x="90" y="120" width="360" height="74"/>
+<text class="title" x="270.0" y="145">用户账号</text>
+<text class="table" x="270.0" y="175">USER</text>
+<text class="field" x="270.0" y="230">PK id</text>
+<text class="field" x="270.0" y="268">username / role</text>
+<rect class="entity" x="90" y="420" width="360" height="200"/>
+<rect class="head" x="90" y="420" width="360" height="74"/>
+<text class="title" x="270.0" y="445">员工</text>
+<text class="table" x="270.0" y="475">STAFF</text>
+<text class="field" x="270.0" y="530">PK id, FK user_id</text>
+<text class="field" x="270.0" y="568">工号 / 分组 / 能力系数</text>
+<rect class="entity" x="930" y="430" width="470" height="230"/>
+<rect class="head" x="930" y="430" width="470" height="74"/>
+<text class="title" x="1165.0" y="455">裁单主表</text>
+<text class="table" x="1165.0" y="485">CUT_SHEET_CORE</text>
+<text class="field" x="1165.0" y="540">PK id</text>
+<text class="field" x="1165.0" y="578">客户 / 款号 / 床号</text>
+<text class="field" x="1165.0" y="616">布号 / 状态 / 总件数</text>
+<rect class="entity" x="720" y="120" width="360" height="180"/>
+<rect class="head" x="720" y="120" width="360" height="74"/>
+<text class="title" x="900.0" y="145">尺码统计</text>
+<text class="table" x="900.0" y="175">CUT_SHEET_SIZE</text>
+<text class="field" x="900.0" y="230">PK id, FK cut_sheet_id</text>
+<text class="field" x="900.0" y="268">尺码 / 需求件数 / 实际件数</text>
+<rect class="entity" x="1190" y="120" width="360" height="180"/>
+<rect class="head" x="1190" y="120" width="360" height="74"/>
+<text class="title" x="1370.0" y="145">布序数据</text>
+<text class="table" x="1370.0" y="175">CUT_SHEET_CLOTH</text>
+<text class="field" x="1370.0" y="230">PK id, FK cut_sheet_id</text>
+<text class="field" x="1370.0" y="268">布序 / 计划件数</text>
+<rect class="entity" x="1660" y="120" width="380" height="180"/>
+<rect class="head" x="1660" y="120" width="380" height="74"/>
+<text class="title" x="1850.0" y="145">裁单需求</text>
+<text class="table" x="1850.0" y="175">CUT_SHEET_DEMAND</text>
+<text class="field" x="1850.0" y="230">PK id, FK cut_sheet_id</text>
+<text class="field" x="1850.0" y="268">尺码 / 件数或比例</text>
+<rect class="entity" x="1700" y="430" width="390" height="210"/>
+<rect class="head" x="1700" y="430" width="390" height="74"/>
+<text class="title" x="1895.0" y="455">客户裁单</text>
+<text class="table" x="1895.0" y="485">CUT_SHEET_CUSTOMER</text>
+<text class="field" x="1895.0" y="540">PK id, FK cut_sheet_id</text>
+<text class="field" x="1895.0" y="578">客户名 / 独立床号</text>
+<text class="field" x="1895.0" y="616">客户顺序 / 实际件数</text>
+<rect class="entity" x="1960" y="780" width="390" height="190"/>
+<rect class="head" x="1960" y="780" width="390" height="74"/>
+<text class="title" x="2155.0" y="805">客户需求</text>
+<text class="table" x="2155.0" y="835">CUT_SHEET_CUSTOMER_DEMAND</text>
+<text class="field" x="2155.0" y="890">PK id, FK customer_id</text>
+<text class="field" x="2155.0" y="928">尺码 / 件数或比例</text>
+<rect class="entity" x="1330" y="840" width="470" height="230"/>
+<rect class="head" x="1330" y="840" width="470" height="74"/>
+<text class="title" x="1565.0" y="865">扎货明细</text>
+<text class="table" x="1565.0" y="895">CUT_SHEET_BUNDLE</text>
+<text class="field" x="1565.0" y="950">PK id, FK cut_sheet_id/customer_id</text>
+<text class="field" x="1565.0" y="988">扎号 / 尺码 / 件数</text>
+<text class="field" x="1565.0" y="1026">布序 / 原尺码 / 目标尺码</text>
+<rect class="entity" x="600" y="980" width="430" height="220"/>
+<rect class="head" x="600" y="980" width="430" height="74"/>
+<text class="title" x="815.0" y="1005">员工任务</text>
+<text class="table" x="815.0" y="1035">STAFF_TASK</text>
+<text class="field" x="815.0" y="1090">PK id, FK staff_id/cut_sheet_id</text>
+<text class="field" x="815.0" y="1128">分配件数 / 状态</text>
+<text class="field" x="815.0" y="1166">完成时间</text>
+<rect class="entity" x="1160" y="1280" width="430" height="200"/>
+<rect class="head" x="1160" y="1280" width="430" height="74"/>
+<text class="title" x="1375.0" y="1305">任务明细</text>
+<text class="table" x="1375.0" y="1335">STAFF_TASK_ITEM</text>
+<text class="field" x="1375.0" y="1390">PK id, FK task_id/bundle_id</text>
+<text class="field" x="1375.0" y="1428">扎号 / 尺码 / 件数</text>
+  <text class="relLabel" x="270" y="365">1 : 0..1</text>
+  <text class="relLabel" x="1000" y="375">1 : N</text>
+  <text class="relLabel" x="1320" y="375">1 : N</text>
+  <text class="relLabel" x="1745" y="375">1 : N</text>
+  <text class="relLabel" x="1548" y="515">1 : N</text>
+  <text class="relLabel" x="1940" y="765">1 : N</text>
+  <text class="relLabel" x="1875" y="860">1 : N</text>
+  <text class="relLabel" x="1235" y="820">1 : N</text>
+  <text class="relLabel" x="430" y="1050">1 : N</text>
+  <text class="relLabel" x="725" y="790">1 : N</text>
+  <text class="relLabel" x="1120" y="1260">1 : N</text>
+  <text class="relLabel" x="1480" y="1180">1 : N</text>
+</svg>

@@ -1,0 +1,115 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "账号登录"
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/cut-sheet-create/index",
+			"style": {
+				"navigationBarTitleText": "录入裁单"
+			}
+		},
+		{
+			"path": "pages/roleSelect/index",
+			"style": {
+				"navigationBarTitleText": "切换角色"
+			}
+		},
+		{
+			"path": "pages/cutSheetResult/index",
+			"style": {
+				"navigationBarTitleText": "裁单详情"
+			}
+		},
+		{
+			"path": "pages/cutSheetList/index",
+			"style": {
+				"navigationBarTitleText": "裁单列表",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/cutSheetEdit/index",
+			"style": {
+				"navigationBarTitleText": "修改裁单"
+			}
+		},
+		{
+			"path": "pages/cutSheetBundleEdit/index",
+			"style": {
+				"navigationBarTitleText": "编辑扎货"
+			}
+		},
+		{
+			"path": "pages/staffList/index",
+			"style": {
+				"navigationBarTitleText": "员工管理",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/accountManage/index",
+			"style": {
+				"navigationBarTitleText": "账号管理",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/distributeManage/index",
+			"style": {
+				"navigationBarTitleText": "分配管理",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "pages/myTasks/index",
+				"style": {
+					"navigationBarTitleText": "我的任务",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/myStats/index",
+			"style": {
+				"navigationBarTitleText": "完成件数明细",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/staffCompletion/index",
+			"style": {
+				"navigationBarTitleText": "员工完成情况",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/staffCompletionDetail/index",
+			"style": {
+				"navigationBarTitleText": "员工明细",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/statistics/index",
+			"style": {
+				"navigationBarTitleText": "数据统计",
+				"enablePullDownRefresh": true
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "裁床分配系统",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#F3F5F7"
+	}
+}

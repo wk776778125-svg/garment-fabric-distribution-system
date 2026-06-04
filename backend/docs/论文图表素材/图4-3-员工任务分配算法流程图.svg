@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="930" viewBox="0 0 1760 930">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker>
+<style>.arrow{fill:none;stroke:#111;stroke-width:2.4;marker-end:url(#arrow)}.box,.round,.diamond{fill:#fff;stroke:#111;stroke-width:2.5}.txt{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:30px;font-weight:600;fill:#111;text-anchor:middle;dominant-baseline:middle}.label{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:25px;font-weight:700;fill:#111;text-anchor:middle;dominant-baseline:middle}.stage{font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif;font-size:24px;font-weight:700;fill:#111}.stageLine{stroke:#111;stroke-width:1.4;stroke-dasharray:8 8;opacity:.65}</style></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text class="stage" x="60" y="42">① 选择与目标计算</text><line class="stageLine" x1="60" y1="310" x2="1700" y2="310"/>
+<text class="stage" x="60" y="335">② 预分配与优化</text><line class="stageLine" x1="60" y1="660" x2="1700" y2="660"/>
+<text class="stage" x="60" y="690">③ 确认与保存</text>
+  <path class="arrow" d="M 340 123 L 400 123"/>
+  <path class="arrow" d="M 660 123 L 720 126"/>
+  <path class="arrow" d="M 1030 126 L 1090 126"/>
+  <path class="arrow" d="M 1390 126 L 1450 126"/>
+  <path class="arrow" d="M 1575 172 L 1575 270 L 210 270 L 210 345"/>
+  <path class="arrow" d="M 360 388 L 430 391"/>
+  <path class="arrow" d="M 750 391 L 820 391"/>
+  <path class="arrow" d="M 1120 391 L 1165 391"/>
+  <path class="arrow" d="M 1435 391 L 1370 600 L 1410 601"/>
+  <path class="arrow" d="M 1300 466 L 1300 660 L 205 660 L 205 700"/>
+  <path class="arrow" d="M 1565 647 L 1565 660 L 205 660 L 205 700"/>
+  <path class="arrow" d="M 350 743 L 410 743"/>
+  <path class="arrow" d="M 720 743 L 780 743"/>
+  <path class="arrow" d="M 1010 743 L 1070 743"/>
+  <path class="arrow" d="M 1370 743 L 1430 743"/>
+<rect class="round" x="60" y="80" width="280" height="86" rx="24"/>
+<text class="txt" x="200.0" y="123.0">选择待分配裁单</text>
+<rect class="box" x="400" y="80" width="260" height="86" rx="0"/>
+<text class="txt" x="530.0" y="123.0">选择同组员工</text>
+<rect class="box" x="720" y="80" width="310" height="92" rx="0"/>
+<text class="txt" x="875.0" y="108.0">确定分配方式</text>
+<text class="txt" x="875.0" y="146.0">平均/能力/手动</text>
+<rect class="box" x="1090" y="80" width="300" height="92" rx="0"/>
+<text class="txt" x="1240.0" y="108.0">计算或校验</text>
+<text class="txt" x="1240.0" y="146.0">每人目标件数</text>
+<rect class="box" x="1450" y="80" width="250" height="92" rx="0"/>
+<text class="txt" x="1575.0" y="108.0">整数化目标</text>
+<text class="txt" x="1575.0" y="146.0">总件数不变</text>
+<rect class="box" x="60" y="345" width="300" height="86" rx="0"/>
+<text class="txt" x="210.0" y="388.0">生成允许误差区间</text>
+<rect class="box" x="430" y="345" width="320" height="92" rx="0"/>
+<text class="txt" x="590.0" y="373.0">扎货按件数排序</text>
+<text class="txt" x="590.0" y="411.0">优先整扎分配</text>
+<rect class="box" x="820" y="345" width="300" height="92" rx="0"/>
+<text class="txt" x="970.0" y="373.0">评分选择员工</text>
+<text class="txt" x="970.0" y="411.0">减少目标偏差</text>
+<polygon class="diamond" points="1300,316.0 1435.0,391 1300,466.0 1165.0,391"/>
+<text class="txt" x="1300" y="373">超误差或</text>
+<text class="txt" x="1300" y="411">未分配？</text>
+<rect class="box" x="1410" y="555" width="310" height="92" rx="0"/>
+<text class="txt" x="1565.0" y="583.0">整扎转移/交换优化</text>
+<text class="txt" x="1565.0" y="621.0">必要时最小拆扎</text>
+<rect class="box" x="60" y="700" width="290" height="86" rx="0"/>
+<text class="txt" x="205.0" y="743.0">生成预分配结果</text>
+<rect class="box" x="410" y="700" width="310" height="86" rx="0"/>
+<text class="txt" x="565.0" y="725.0">管理员查看</text>
+<text class="txt" x="565.0" y="763.0">并可手动调整</text>
+<rect class="box" x="780" y="700" width="230" height="86" rx="0"/>
+<text class="txt" x="895.0" y="743.0">提交分配</text>
+<rect class="box" x="1070" y="700" width="300" height="86" rx="0"/>
+<text class="txt" x="1220.0" y="725.0">写入员工任务</text>
+<text class="txt" x="1220.0" y="763.0">与任务明细</text>
+<rect class="round" x="1430" y="700" width="280" height="86" rx="24"/>
+<text class="txt" x="1570.0" y="725.0">更新裁单状态</text>
+<text class="txt" x="1570.0" y="763.0">分配流程结束</text>
+  <text class="label" x="1450" y="475">是</text>
+  <text class="label" x="1260" y="646">否</text>
+</svg>

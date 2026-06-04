@@ -1,0 +1,30 @@
+# ───── Java / Maven (backend) ─────
+backend/target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# ───── Node / uni-app (miniapp) ─────
+miniapp/node_modules/
+miniapp/dist/
+miniapp/unpackage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ───── IDE ─────
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ───── OS ─────
+.DS_Store
+Thumbs.db
+
+# ───── 本地环境变量 / 密钥 ─────
+.env
+*.local
+application-local.yml

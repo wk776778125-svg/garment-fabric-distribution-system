@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L0,6 L9,3 z" fill="#333" />
+  </marker>
+  <style>
+    .title { font: 700 28px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxTitle { font: 700 18px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#111; }
+    .boxText { font: 15px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .small { font: 14px 'PingFang SC','Microsoft YaHei','SimSun',sans-serif; fill:#333; }
+    .arrow { stroke:#333; stroke-width:2; fill:none; marker-end:url(#arrow); }
+  </style>
+</defs>
+<rect x="0" y="0" width="1200" height="980" fill="white"/>
+
+<text x="600.0" y="48" text-anchor="middle" class="title">图3-1 系统总体架构图</text>
+<rect x="150" y="90" width="900" height="105" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="120" text-anchor="middle" class="boxTitle">用户层</text>
+<text x="600.0" y="148" text-anchor="middle" class="boxText">管理员 / 员工管理员 / 裁货员工 / 普通员工</text>
+<path d="M600.0,195 L600.0,215" class="arrow"/>
+<rect x="150" y="215" width="900" height="105" rx="8" fill="#F4F7FB" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="245" text-anchor="middle" class="boxTitle">小程序前端层 uni-app</text>
+<text x="600.0" y="273" text-anchor="middle" class="boxText">登录、首页、裁单录入、裁单列表、裁单详情、分配管理、员工管理、我的任务、统计页</text>
+<path d="M600.0,320 L600.0,340" class="arrow"/>
+<rect x="150" y="340" width="900" height="105" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="370" text-anchor="middle" class="boxTitle">统一请求层</text>
+<text x="600.0" y="398" text-anchor="middle" class="boxText">request.js 统一封装请求，并在请求头携带 token</text>
+<path d="M600.0,445 L600.0,465" class="arrow"/>
+<rect x="150" y="465" width="900" height="105" rx="8" fill="#F4F7FB" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="495" text-anchor="middle" class="boxTitle">后端接口层 Spring Boot Controller</text>
+<text x="600.0" y="523" text-anchor="middle" class="boxText">AuthController、CutSheetController、AssignmentManage</text>
+<text x="600.0" y="546" text-anchor="middle" class="boxText">Controller、StaffController、StaffTaskController</text>
+<path d="M600.0,570 L600.0,590" class="arrow"/>
+<rect x="150" y="590" width="900" height="105" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="620" text-anchor="middle" class="boxTitle">业务服务层</text>
+<text x="600.0" y="648" text-anchor="middle" class="boxText">登录认证、扎货生成、裁单状态回写、员工任务分配、统计查询</text>
+<path d="M600.0,695 L600.0,715" class="arrow"/>
+<rect x="150" y="715" width="900" height="105" rx="8" fill="#F4F7FB" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="745" text-anchor="middle" class="boxTitle">数据访问层 MyBatis Mapper</text>
+<text x="600.0" y="773" text-anchor="middle" class="boxText">UserMapper、CutSheetCoreMapper、CutSheetBundleMapper</text>
+<text x="600.0" y="796" text-anchor="middle" class="boxText">、StaffMapper、StaffTaskMapper 等</text>
+<path d="M600.0,820 L600.0,840" class="arrow"/>
+<rect x="150" y="840" width="900" height="105" rx="8" fill="#F8FBFF" stroke="#4B75B9" stroke-width="1.5"/>
+<text x="600.0" y="870" text-anchor="middle" class="boxTitle">MySQL 数据库</text>
+<text x="600.0" y="898" text-anchor="middle" class="boxText">账号表、员工表、裁单表、尺码表、布料表、扎货表、员工任务表、任务明细表</text>
+</svg>

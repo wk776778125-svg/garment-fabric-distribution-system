@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1050" viewBox="0 0 1700 1050">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/>
+  </marker>
+  <style>
+    .arrow { fill:none; stroke:#111; stroke-width:2.4; marker-end:url(#arrow); }
+    .box { fill:#fff; stroke:#111; stroke-width:2.5; }
+    .round { fill:#fff; stroke:#111; stroke-width:2.5; }
+    .diamond { fill:#fff; stroke:#111; stroke-width:2.5; }
+    .txt { font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif; font-size:30px; font-weight:600; fill:#111; text-anchor:middle; dominant-baseline:middle; }
+    .label { font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif; font-size:25px; font-weight:700; fill:#111; text-anchor:middle; dominant-baseline:middle; }
+    .stage { font-family:PingFang SC, Heiti SC, Microsoft YaHei, SimHei, Arial, sans-serif; font-size:24px; font-weight:700; fill:#111; }
+    .stageLine { stroke:#111; stroke-width:1.4; stroke-dasharray:8 8; opacity:.65; }
+  </style>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text class="stage" x="60" y="42">① 输入与校验</text>
+<line class="stageLine" x1="60" y1="300" x2="1640" y2="300"/>
+<text class="stage" x="60" y="325">② 改码与归属</text>
+<line class="stageLine" x1="60" y1="630" x2="1640" y2="630"/>
+<text class="stage" x="60" y="655">③ 合并与输出</text>
+  <path class="arrow" d="M 320 123 L 370 123"/>
+  <path class="arrow" d="M 670 123 L 720 123"/>
+  <path class="arrow" d="M 1020 123 L 1070 123"/>
+  <path class="arrow" d="M 1290 123 L 1410 123"/>
+  <path class="arrow" d="M 1180 192 L 1180 245 L 210 245 L 210 350"/>
+  <path class="arrow" d="M 360 396 L 410 396"/>
+  <path class="arrow" d="M 740 396 L 800 396"/>
+  <path class="arrow" d="M 1020 396 L 1130 346"/>
+  <path class="arrow" d="M 910 465 L 910 494 L 1130 494"/>
+  <path class="arrow" d="M 1420 346 L 1440 346 L 1460 415"/>
+  <path class="arrow" d="M 1420 494 L 1440 494 L 1440 415 L 1460 415"/>
+  <path class="arrow" d="M 1560 458 L 1560 590 L 225 590 L 225 680"/>
+  <path class="arrow" d="M 390 726 L 470 726"/>
+  <path class="arrow" d="M 690 726 L 820 681"/>
+  <path class="arrow" d="M 580 795 L 580 829 L 820 829"/>
+  <path class="arrow" d="M 1120 681 L 1150 681 L 1150 748 L 1180 748"/>
+  <path class="arrow" d="M 1120 829 L 1150 829 L 1150 748 L 1180 748"/>
+  <path class="arrow" d="M 1440 748 L 1490 748"/>
+  <rect class="round" x="60" y="80" width="260" height="86" rx="24"/>
+  <text class="txt" x="190.0" y="105.0">录入裁单</text>
+  <text class="txt" x="190.0" y="143.0">基础信息</text>
+  <rect class="box" x="370" y="80" width="300" height="86" rx="0"/>
+  <text class="txt" x="520.0" y="105.0">读取图纸、布序</text>
+  <text class="txt" x="520.0" y="143.0">与客户需求</text>
+  <rect class="box" x="720" y="80" width="300" height="86" rx="0"/>
+  <text class="txt" x="870.0" y="105.0">计算总件数</text>
+  <text class="txt" x="870.0" y="143.0">与尺码供需差异</text>
+  <polygon class="diamond" points="1180,54.0 1290.0,123 1180,192.0 1070.0,123"/>
+  <text class="txt" x="1180" y="123">改码是否合法？</text>
+  <rect class="box" x="1410" y="80" width="240" height="86" rx="0"/>
+  <text class="txt" x="1530.0" y="105.0">异常返回</text>
+  <text class="txt" x="1530.0" y="143.0">提示录入错误</text>
+  <rect class="box" x="60" y="350" width="300" height="92" rx="0"/>
+  <text class="txt" x="210.0" y="378.0">生成改码供需关系</text>
+  <text class="txt" x="210.0" y="416.0">尽量减少改码次数</text>
+  <rect class="box" x="410" y="350" width="330" height="92" rx="0"/>
+  <text class="txt" x="575.0" y="378.0">生成未归位扎货</text>
+  <text class="txt" x="575.0" y="416.0">并标记改码位置</text>
+  <polygon class="diamond" points="910,327.0 1020.0,396 910,465.0 800.0,396"/>
+  <text class="txt" x="910" y="396">多客户同床？</text>
+  <rect class="box" x="1130" y="300" width="290" height="92" rx="0"/>
+  <text class="txt" x="1275.0" y="328.0">按客户顺序划分归属</text>
+  <text class="txt" x="1275.0" y="366.0">边界处拆分</text>
+  <rect class="box" x="1130" y="455" width="290" height="78" rx="0"/>
+  <text class="txt" x="1275.0" y="494.0">单客户货物归属</text>
+  <rect class="box" x="1460" y="372" width="200" height="86" rx="0"/>
+  <text class="txt" x="1560.0" y="397.0">确定货物</text>
+  <text class="txt" x="1560.0" y="435.0">客户归属</text>
+  <rect class="box" x="60" y="680" width="330" height="92" rx="0"/>
+  <text class="txt" x="225.0" y="708.0">按同布、同原始尺码</text>
+  <text class="txt" x="225.0" y="746.0">进行分组</text>
+  <polygon class="diamond" points="580,657.0 690.0,726 580,795.0 470.0,726"/>
+  <text class="txt" x="580" y="726">合并小扎？</text>
+  <rect class="box" x="820" y="635" width="300" height="92" rx="0"/>
+  <text class="txt" x="970.0" y="663.0">同组小扎靠拢合并</text>
+  <text class="txt" x="970.0" y="701.0">总件数保持不变</text>
+  <rect class="box" x="820" y="790" width="300" height="78" rx="0"/>
+  <text class="txt" x="970.0" y="829.0">保留原扎货结构</text>
+  <rect class="box" x="1180" y="705" width="260" height="86" rx="0"/>
+  <text class="txt" x="1310.0" y="730.0">生成连续扎号</text>
+  <text class="txt" x="1310.0" y="768.0">用于标签打印</text>
+  <rect class="round" x="1490" y="705" width="190" height="86" rx="24"/>
+  <text class="txt" x="1585.0" y="730.0">保存数据</text>
+  <text class="txt" x="1585.0" y="768.0">生成详情</text>
+  <text class="label" x="1330" y="105">否</text>
+  <text class="label" x="1136" y="245">是</text>
+  <text class="label" x="1060" y="340">是</text>
+  <text class="label" x="1030" y="518">否</text>
+  <text class="label" x="765" y="675">是</text>
+  <text class="label" x="675" y="842">否</text>
+</svg>

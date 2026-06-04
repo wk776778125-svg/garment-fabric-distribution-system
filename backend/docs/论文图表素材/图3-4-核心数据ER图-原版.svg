@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 1.6; rx: 8; }
+      .main { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 8; }
+      .title { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; }
+      .field { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 15px; fill: #334155; }
+      .note { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 14px; fill: #64748b; }
+      .rel { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #1d4ed8; }
+      .line { stroke: #475569; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .soft { stroke: #94a3b8; stroke-width: 1.5; fill: none; marker-end: url(#arrowSoft); }
+      .pk { fill: #1d4ed8; font-weight: 700; }
+      .fk { fill: #0f766e; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowSoft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1120"/>
+
+  <!-- Cut sheet cluster -->
+  <rect class="main" x="590" y="58" width="310" height="254"/>
+  <text class="title" x="615" y="92">cut_sheet_core 裁单主表</text>
+  <text class="field pk" x="615" y="124">PK id</text>
+  <text class="field" x="615" y="150">customer 客户名称</text>
+  <text class="field" x="615" y="176">variant_number 款号</text>
+  <text class="field" x="615" y="202">bed_number 床号</text>
+  <text class="field" x="615" y="228">cloth_number 布号</text>
+  <text class="field" x="615" y="254">requested_total / actual_total</text>
+  <text class="field" x="615" y="280">state 裁单状态</text>
+
+  <rect class="box" x="70" y="66" width="300" height="164"/>
+  <text class="title" x="95" y="100">cut_sheet_size 尺码统计表</text>
+  <text class="field pk" x="95" y="132">PK id</text>
+  <text class="field fk" x="95" y="158">FK cut_sheet_id</text>
+  <text class="field" x="95" y="184">size 尺码</text>
+  <text class="field" x="95" y="210">requested_qty / actual_qty</text>
+
+  <rect class="box" x="70" y="282" width="300" height="164"/>
+  <text class="title" x="95" y="316">cut_sheet_cloth 布序表</text>
+  <text class="field pk" x="95" y="348">PK id</text>
+  <text class="field fk" x="95" y="374">FK cut_sheet_id</text>
+  <text class="field" x="95" y="400">cloth_index 布序</text>
+  <text class="field" x="95" y="426">planned_pieces 件数</text>
+
+  <rect class="box" x="70" y="498" width="300" height="188"/>
+  <text class="title" x="95" y="532">cut_sheet_demand 需求表</text>
+  <text class="field pk" x="95" y="564">PK id</text>
+  <text class="field fk" x="95" y="590">FK cut_sheet_id</text>
+  <text class="field" x="95" y="616">size 尺码</text>
+  <text class="field" x="95" y="642">demand_qty 需求件数</text>
+  <text class="field" x="95" y="668">demand_ratio 需求比例</text>
+
+  <rect class="box" x="590" y="384" width="310" height="214"/>
+  <text class="title" x="615" y="418">cut_sheet_customer 多客户表</text>
+  <text class="field pk" x="615" y="450">PK id</text>
+  <text class="field fk" x="615" y="476">FK cut_sheet_id</text>
+  <text class="field" x="615" y="502">customer_name 客户名</text>
+  <text class="field" x="615" y="528">bed_number 客户床号</text>
+  <text class="field" x="615" y="554">customer_order 客户顺序</text>
+  <text class="field" x="615" y="580">requested_total / actual_total</text>
+
+  <rect class="box" x="1210" y="384" width="320" height="188"/>
+  <text class="title" x="1235" y="418">customer_demand 客户需求表</text>
+  <text class="field pk" x="1235" y="450">PK id</text>
+  <text class="field fk" x="1235" y="476">FK cut_sheet_id</text>
+  <text class="field fk" x="1235" y="502">FK cut_sheet_customer_id</text>
+  <text class="field" x="1235" y="528">size 尺码</text>
+  <text class="field" x="1235" y="554">demand_qty / demand_ratio</text>
+
+  <rect class="box" x="1210" y="66" width="320" height="254"/>
+  <text class="title" x="1235" y="100">cut_sheet_bundle 扎货明细表</text>
+  <text class="field pk" x="1235" y="132">PK id</text>
+  <text class="field fk" x="1235" y="158">FK cut_sheet_id</text>
+  <text class="field fk" x="1235" y="184">FK customer_id</text>
+  <text class="field" x="1235" y="210">bundle_no 扎号</text>
+  <text class="field" x="1235" y="236">size / origin_size / target_size</text>
+  <text class="field" x="1235" y="262">pieces 件数</text>
+  <text class="field" x="1235" y="288">cloth_index / is_split</text>
+
+  <!-- Staff and task cluster -->
+  <rect class="box" x="70" y="834" width="280" height="164"/>
+  <text class="title" x="95" y="868">user 用户账号表</text>
+  <text class="field pk" x="95" y="900">PK id</text>
+  <text class="field" x="95" y="926">username 登录账号</text>
+  <text class="field" x="95" y="952">password 密码哈希</text>
+  <text class="field" x="95" y="978">role / status</text>
+
+  <rect class="box" x="470" y="820" width="300" height="214"/>
+  <text class="title" x="495" y="854">staff 员工表</text>
+  <text class="field pk" x="495" y="886">PK id</text>
+  <text class="field fk" x="495" y="912">FK user_id</text>
+  <text class="field" x="495" y="938">username 员工账号</text>
+  <text class="field" x="495" y="964">work_num 工号</text>
+  <text class="field" x="495" y="990">group_num 分组</text>
+  <text class="field" x="495" y="1016">capacity_factor 能力系数</text>
+
+  <rect class="main" x="900" y="772" width="310" height="254"/>
+  <text class="title" x="925" y="806">staff_task 员工任务表</text>
+  <text class="field pk" x="925" y="838">PK id</text>
+  <text class="field fk" x="925" y="864">FK staff_id</text>
+  <text class="field fk" x="925" y="890">FK cut_sheet_id</text>
+  <text class="field fk" x="925" y="916">FK customer_id</text>
+  <text class="field" x="925" y="942">variant_number / bed_number</text>
+  <text class="field" x="925" y="968">account 分配件数</text>
+  <text class="field" x="925" y="994">status / completed_at</text>
+
+  <rect class="box" x="1260" y="772" width="300" height="228"/>
+  <text class="title" x="1285" y="806">staff_task_item 任务明细表</text>
+  <text class="field pk" x="1285" y="838">PK id</text>
+  <text class="field fk" x="1285" y="864">FK staff_task_id</text>
+  <text class="field fk" x="1285" y="890">FK cut_sheet_id</text>
+  <text class="field fk" x="1285" y="916">FK bundle_id</text>
+  <text class="field" x="1285" y="942">bundle_no 扎号</text>
+  <text class="field" x="1285" y="968">size / pieces / is_split</text>
+
+  <!-- Relationships -->
+  <path class="line" d="M 590 150 L 370 150"/>
+  <text class="rel" x="456" y="136">1:N</text>
+
+  <path class="line" d="M 590 238 C 485 238 475 360 370 360"/>
+  <text class="rel" x="472" y="305">1:N</text>
+
+  <path class="line" d="M 590 292 C 470 338 470 592 370 592"/>
+  <text class="rel" x="470" y="468">1:N</text>
+
+  <path class="line" d="M 745 312 L 745 384"/>
+  <text class="rel" x="760" y="356">1:N</text>
+
+  <path class="line" d="M 900 180 L 1210 180"/>
+  <text class="rel" x="1038" y="166">1:N</text>
+
+  <path class="line" d="M 900 486 L 1210 486"/>
+  <text class="rel" x="1038" y="472">1:N</text>
+
+  <path class="soft" d="M 900 420 C 1040 365 1090 285 1210 244"/>
+  <text class="rel" x="1035" y="334">1:N</text>
+
+  <path class="line" d="M 350 916 L 470 916"/>
+  <text class="rel" x="394" y="902">1:1</text>
+
+  <path class="line" d="M 770 926 L 900 926"/>
+  <text class="rel" x="818" y="912">1:N</text>
+
+  <path class="line" d="M 1210 890 L 1260 890"/>
+  <text class="rel" x="1224" y="876">1:N</text>
+
+  <path class="soft" d="M 745 598 C 790 700 830 800 900 870"/>
+  <text class="rel" x="790" y="726">1:N</text>
+
+  <path class="soft" d="M 1370 320 C 1370 455 1410 620 1410 772"/>
+  <text class="rel" x="1426" y="620">1:N</text>
+
+  <path class="soft" d="M 1370 572 C 1326 642 1235 720 1150 772"/>
+  <text class="rel" x="1255" y="690">1:N</text>
+
+  <text class="note" x="70" y="1070">说明：图中 PK 表示主键，FK 表示外键；裁单主表、扎货明细表和员工任务表构成系统核心业务链路。</text>
+</svg>
